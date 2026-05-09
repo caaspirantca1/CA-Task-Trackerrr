@@ -1,0 +1,23 @@
+{
+  "name": "CA Nepal Pro",
+  "short_name": "CA Nepal",
+  "description": "Professional CA ecosystem for Nepal",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "scope": "./",
+  "categories": ["business", "finance", "productivity"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%23050505'/%3E%3Crect x='8' y='8' width='496' height='496' rx='88' fill='none' stroke='%23c9a84c' stroke-width='8'/%3E%3Ctext x='256' y='290' text-anchor='middle' font-family='serif' font-weight='700' font-size='200' fill='%23c9a84c'%3ECA%3C/text%3E%3C/svg%3E", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%23050505'/%3E%3Crect x='4' y='4' width='184' height='184' rx='36' fill='none' stroke='%23c9a84c' stroke-width='4'/%3E%3Ctext x='96' y='115' text-anchor='middle' font-family='serif' font-weight='700' font-size='76' fill='%23c9a84c'%3ECA%3C/text%3E%3C/svg%3E", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    { "name": "Dashboard", "url": "./index.html#dashboard", "icons": [] },
+    { "name": "Timesheet", "url": "./index.html#timesheet", "icons": [] },
+    { "name": "Finance", "url": "./index.html#finance", "icons": [] }
+  ]
+}
